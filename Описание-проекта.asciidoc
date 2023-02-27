@@ -1,5 +1,7 @@
 Добро пожаловать в Passport Registration System!
-![image](https://user-images.githubusercontent.com/102857937/221605340-a8123e3f-fe0e-46a5-ab70-9ee47ec306ce.png)
+![Screenshot_4]()
+
+
 
 
 Программный продукт Passport registration system является полностью самостоятельной разработкой компании. Ранее продукт не разрабатывался. Представляет собой независимый, самодостаточный программный продукт.
