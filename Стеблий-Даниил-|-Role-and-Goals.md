@@ -1,4 +1,4 @@
-# [Role](Role)
+# [Role](https://github.com/danny31311/Passport/wiki/Стеблий-Даниил-%7C-Role-and-Goals#role)
 
 В проекте «Passport Registration System» моя роль - Middle Programmer. В мои задачи входит:
 
@@ -9,7 +9,7 @@
 * Проверка работоспособности и рефакторинг кода программного обеспечения
 * Согласование действий с другими разработчиками при проведении совместных разработок
 
-# [Goals](goals)
+# [Goals](https://github.com/danny31311/Passport/wiki/Стеблий-Даниил-%7C-Role-and-Goals#goals)
 * Мои цели в проекте «Passport Registration System»:
 * Получить опыт работы с Git
 * Получить опыт работы с SQL
